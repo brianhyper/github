@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to-do-list</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="phone">
+      <h1>My To-Do List</h1>
+      <p class="subtitle">Plan your day</p>
+
+      <section class="input-row">
+        <input type="text" id="taskInput" placeholder="New task">
+        <button id="addBtn">Add</button>
+      </section>
+
+      <ul id="taskList"></ul>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="to-do-list.js"></script>
+  </body>
+</html>
